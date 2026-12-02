@@ -1,0 +1,1 @@
+"power.c" OPTIMIZE (8,SPEED) BROWSE DEBUG OBJECTEXTEND PRINT(.\Listings\power.lst) OBJECT(.\Objects\power.obj)
